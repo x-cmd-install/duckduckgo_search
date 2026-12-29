@@ -14,12 +14,12 @@ x install duckduckgo_search
 
 ## Code insight
 
-Total: **3,293** lines of code across **36** files in the top 5 languages.
+Total: **3,308** lines of code across **36** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 3,063 | 48 | 549 | 32 |
-| Toml | 150 | 4 | 13 | 1 |
+| Python | 3,077 | 55 | 551 | 32 |
+| Toml | 151 | 4 | 13 | 1 |
 | Makefile | 32 | 0 | 8 | 1 |
 | Dockerfile | 17 | 9 | 8 | 1 |
 | Yaml | 16 | 0 | 0 | 1 |
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v9.16.1` (2026-10-23)
-- **Last commit**: 2026-10-23
+- **Latest**: `v9.16.3` (2026-12-29)
+- **Last commit**: 2026-12-29
 
 ## Popularity
 
-- **Stars**: 3,147 · **Forks**: 290 · **Open issues**: 111 · **Contributors**: 4
+- **Stars**: 3,148 · **Forks**: 290 · **Open issues**: 111 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 217 · **Merged PRs**: 186 · **Open PRs**: 20 · **Closed issues**: 95 · **Open issues**: 16 · **Commits**: 885
+- **Releases**: 219 · **Merged PRs**: 187 · **Open PRs**: 25 · **Closed issues**: 97 · **Open issues**: 14 · **Commits**: 892
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-29 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-01 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-02 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-07 | 68 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-29 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-03 | 16 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-08 | 69 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for duckduckgo_search lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:58:40Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:26:45Z._
