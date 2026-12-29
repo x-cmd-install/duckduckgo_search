@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/deedy5/ddgs/releases/422317373",
-  "assets_url": "https://api.github.com/repos/deedy5/ddgs/releases/422317373/assets",
-  "upload_url": "https://uploads.github.com/repos/deedy5/ddgs/releases/422317373/assets{?name,label}",
-  "html_url": "https://github.com/deedy5/ddgs/releases/tag/v9.16.1",
-  "id": 422317373,
+  "url": "https://api.github.com/repos/deedy5/ddgs/releases/501767112",
+  "assets_url": "https://api.github.com/repos/deedy5/ddgs/releases/501767112/assets",
+  "upload_url": "https://uploads.github.com/repos/deedy5/ddgs/releases/501767112/assets{?name,label}",
+  "html_url": "https://github.com/deedy5/ddgs/releases/tag/v9.16.3",
+  "id": 501767112,
   "author": {
     "login": "deedy5",
     "id": 65482418,
@@ -25,21 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOFYw4d84ZLA09",
-  "tag_name": "v9.16.1",
+  "node_id": "RE_kwDOFYw4d84d6FvI",
+  "tag_name": "v9.16.3",
   "target_commitish": "main",
-  "name": "v9.16.1",
+  "name": "v9.16.3",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-10-23T21:12:27Z",
-  "updated_at": "2026-10-23T21:16:26Z",
-  "published_at": "2026-10-23T21:16:26Z",
+  "created_at": "2026-12-29T02:27:21Z",
+  "updated_at": "2026-12-29T02:31:55Z",
+  "published_at": "2026-12-29T02:31:55Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/deedy5/ddgs/tarball/v9.16.1",
-  "zipball_url": "https://api.github.com/repos/deedy5/ddgs/zipball/v9.16.1",
-  "body": "## What's Changed\r\n* fix(engines): add one iteration to extract results from pending futures by @deedy5 in https://github.com/deedy5/ddgs/pull/496\r\n\r\n\r\n**Full Changelog**: https://github.com/deedy5/ddgs/compare/v9.16.0...v9.16.1",
-  "mentions_count": 1
+  "tarball_url": "https://api.github.com/repos/deedy5/ddgs/tarball/v9.16.3",
+  "zipball_url": "https://api.github.com/repos/deedy5/ddgs/zipball/v9.16.3",
+  "body": "## What's Changed\r\n* Bugfix: [fix(engines): Duckduckgo - sanitize urls](https://github.com/deedy5/ddgs/commit/b584ff27ff029f9ab2de3cd63ea61cfcaf07e530)\r\n\r\n**Full Changelog**: https://github.com/deedy5/ddgs/compare/v9.16.2...v9.16.3"
 }
