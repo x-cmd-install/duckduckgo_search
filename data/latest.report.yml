@@ -7,7 +7,7 @@ about:
   latestVersion: "v9.16.3"
   latestRelease: "v9.16.3"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:17:11Z
+  collectedAt: 2027-01-02T06:48:20Z
 timeline:
   created: 2021-04-25
   lastCommit: 2026-12-29
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-29
   lastPrerelease: 
 popularity:
-  star: 3156
+  star: 3159
   watcher: 20
-  fork: 293
+  fork: 294
   release: 219
   contributor: 4
-  pullRequest: 248
+  pullRequest: 249
   issue: 114
 language:
   Python: 121985
@@ -30,7 +30,7 @@ language:
 totalBytes: 124411
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
     mergedPR: 0
     openPR: 0
@@ -38,7 +38,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 2
     mergedPR: 0
     openPR: 0
@@ -46,7 +46,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 3
     mergedPR: 0
     openPR: 0
@@ -54,7 +54,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 5
     mergedPR: 0
     openPR: 0
@@ -62,7 +62,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 16
     mergedPR: 0
     openPR: 0
@@ -70,7 +70,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 69
     mergedPR: 0
     openPR: 0
@@ -80,13 +80,13 @@ recent:
 total:
   release: 219
   mergedPR: 187
-  openPR: 26
+  openPR: 27
   closedIssue: 97
   openIssue: 17
   commit: 892
 ---
 path: /home/runner/.x-repo/github.com/deedy5/duckduckgo_search
-collectedAt: 2027-01-01T07:17:12Z
+collectedAt: 2027-01-02T06:48:21Z
 loc:
   Python:
     code: 3077
